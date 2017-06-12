@@ -1,3 +1,5 @@
+```
+
  os/arch/arm/src/Makefile
 @@ -136,6 +136,10 @@ EXTRA_LIBS ?=
 EXTRA_LIBPATHS ?=
@@ -10,3 +12,4 @@ endif
 ifeq ($(CONFIG_WINDOWS_NATIVE),y)
   BOARDMAKE = $(if $(wildcard .\board\Makefile),y,)
   LIBPATHS += -L"$(TOPDIR)\$(LIBRARIES_DIR)"
+```
